@@ -2,10 +2,10 @@
   "class": "rogue",
   "builds": [
     {
-      "id": "rain-of-arrows-rogue",
-      "name": "Rain Of Arrows Rogue",
-      "tier": "Z",
-      "file": "rain-of-arrows-rogue.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }

@@ -2,22 +2,10 @@
   "class": "paladin",
   "builds": [
     {
-      "id": "divine-javelin-paladin",
-      "name": "Divine Javelin Paladin",
-      "tier": "Z",
-      "file": "divine-javelin-paladin.json"
-    },
-    {
-      "id": "blessed-shield-paladin",
-      "name": "Blessed Shield Paladin",
-      "tier": "Z",
-      "file": "blessed-shield-paladin.json"
-    },
-    {
-      "id": "divine-javelin-paladin",
-      "name": "Divine Javelin Paladin",
-      "tier": "Z",
-      "file": "divine-javelin-paladin.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }

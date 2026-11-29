@@ -2,10 +2,10 @@
   "class": "necromancer",
   "builds": [
     {
-      "id": "bone-spear-necromancer",
-      "name": "Bone Spear Necromancer",
-      "tier": "C",
-      "file": "bone-spear-necromancer.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }

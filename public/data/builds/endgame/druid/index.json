@@ -2,22 +2,10 @@
   "class": "druid",
   "builds": [
     {
-      "id": "shred-druid",
-      "name": "Shred Druid",
-      "tier": "Z",
-      "file": "shred-druid.json"
-    },
-    {
-      "id": "tornado-druid",
-      "name": "Tornado Druid",
-      "tier": "Z",
-      "file": "tornado-druid.json"
-    },
-    {
-      "id": "trampleslide-druid",
-      "name": "Trampleslide Druid",
-      "tier": "Z",
-      "file": "trampleslide-druid.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }

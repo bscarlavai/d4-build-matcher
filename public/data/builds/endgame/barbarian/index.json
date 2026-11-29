@@ -2,34 +2,10 @@
   "class": "barbarian",
   "builds": [
     {
-      "id": "bash-barbarian",
-      "name": "Bash Barbarian",
-      "tier": "Z",
-      "file": "bash-barbarian.json"
-    },
-    {
-      "id": "kick-death-blow",
-      "name": "Kick Death Blow",
-      "tier": "Z",
-      "file": "kick-death-blow.json"
-    },
-    {
-      "id": "double-swing-barbarian",
-      "name": "Double Swing Barbarian",
-      "tier": "Z",
-      "file": "double-swing-barbarian.json"
-    },
-    {
-      "id": "flay-barbarian",
-      "name": "Flay Barbarian",
-      "tier": "Z",
-      "file": "flay-barbarian.json"
-    },
-    {
-      "id": "kick-barbarian",
-      "name": "Kick Barbarian",
-      "tier": "Z",
-      "file": "kick-barbarian.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "class": "sorcerer",
   "builds": [
     {
-      "id": "frozen-orb-sorcerer",
-      "name": "Frozen Orb Sorcerer",
-      "tier": "D",
-      "file": "frozen-orb-sorcerer.json"
+      "id": "thrash-spiritborn",
+      "name": "Thrash Spiritborn",
+      "tier": "A",
+      "file": "thrash-spiritborn.json"
     }
   ]
 }
