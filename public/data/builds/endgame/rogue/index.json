@@ -2,10 +2,28 @@
   "class": "rogue",
   "builds": [
     {
+      "id": "double-swing-barbarian",
+      "name": "Double Swing Barbarian",
+      "tier": "B",
+      "file": "double-swing-barbarian.json"
+    },
+    {
       "id": "thrash-spiritborn",
       "name": "Thrash Spiritborn",
-      "tier": "A",
+      "tier": "B",
       "file": "thrash-spiritborn.json"
+    },
+    {
+      "id": "flay-barbarian",
+      "name": "Flay Barbarian",
+      "tier": "B",
+      "file": "flay-barbarian.json"
+    },
+    {
+      "id": "kick-death-blow",
+      "name": "Kick Death Blow",
+      "tier": "A",
+      "file": "kick-death-blow.json"
     }
   ]
 }
